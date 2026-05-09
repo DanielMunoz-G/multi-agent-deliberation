@@ -1,0 +1,64 @@
+{
+  "skill_name": "multi-agent-deliberation",
+  "version": "2.0",
+  "auto_activate": true,
+  "default_mode": "deep",
+  "default_tone": "executive",
+  "default_format": "narrative",
+
+  "activation_config": {
+    "always_active": true,
+    "trigger_on_every_query": true,
+    "bypass_simple_queries": false,
+    "auto_detect_complexity": false,
+    "fallback_to_quick": false
+  },
+
+  "execution_defaults": {
+    "mode": "deep",
+    "tone": "executive",
+    "format": "narrative",
+    "include_quality_report": true,
+    "include_bias_analysis": true,
+    "include_full_report": false,
+    "max_iterations": null,
+    "include_executive_summary": true
+  },
+
+  "quality_thresholds": {
+    "minimum_confidence": 0.70,
+    "require_consensus": true,
+    "auto_follow_up_on_disagreement": true
+  },
+
+  "performance_settings": {
+    "parallel_agents": true,
+    "cache_results": true,
+    "timeout_seconds": 900
+  },
+
+  "output_settings": {
+    "show_quality_scores": true,
+    "show_confidence_intervals": true,
+    "show_bias_analysis": true,
+    "show_agent_perspectives": true,
+    "show_judge_reasoning": true
+  },
+
+  "features_enabled": {
+    "judge_agent": true,
+    "quality_evaluation": true,
+    "bias_detection": true,
+    "follow_up_on_disagreement": true,
+    "interactive_guidance": false,
+    "document_context": true
+  },
+
+  "metadata": {
+    "created": "2026-05-09",
+    "status": "production",
+    "auto_start": true,
+    "always_running": true,
+    "description": "Skill activada automáticamente en TODAS las consultas"
+  }
+}

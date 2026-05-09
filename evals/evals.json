@@ -1,0 +1,23 @@
+{
+  "skill_name": "multi-agent-deliberation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "¿Cuál es el futuro del trabajo remoto? ¿Seguirá creciendo o habrá una reversión significativa al trabajo presencial en los próximos años?",
+      "expected_output": "Respuesta consolidada que integra: evidencia académica sobre productividad, casos reales de empresas, estadísticas de adopción remota, análisis crítico de limitaciones, y síntesis de tendencias en la industria",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "¿Es mejor aprender programación con Python o JavaScript para alguien que comienza en 2026? Considera demanda laboral, facilidad de aprendizaje y proyectos viables.",
+      "expected_output": "Análisis equilibrado de ambos lenguajes que integra: estudios académicos, casos de uso en la industria, estadísticas salariales y de demanda, análisis crítico de fortalezas/debilidades, y síntesis de cuándo usar cada uno",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "¿Cuáles son los principales riesgos y beneficios de la inteligencia artificial en los próximos 5 años? Sé equilibrado y considerado.",
+      "expected_output": "Respuesta que integra: investigación académica sobre IA, aplicaciones prácticas implementadas, estadísticas de adopción, análisis crítico de riesgos reales vs sobreestimados, y consenso de expertos en el campo",
+      "files": []
+    }
+  ]
+}
